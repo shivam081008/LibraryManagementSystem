@@ -1,0 +1,6 @@
+[submodule "AdvancedGitAutomationProject"]
+	path = AdvancedGitAutomationProject
+	url = https://github.com/shivam081008/AdvancedGitAutomationProject
+[submodule "external-tools"]
+	path = external-tools
+	url = https://github.com/shivam081008/AdvancedGitAutomationProject
